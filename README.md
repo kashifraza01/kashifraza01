@@ -9,7 +9,6 @@
 - 🚀 Currently learning .NET & Advanced Data Structures
 - 🗄 Strong grip on Java & MySQL
 - 📍 Karachi, Pakistan
-- 🎯 Actively preparing for internships
 
 ---
 
@@ -36,12 +35,10 @@
 - Strengthening DSA problem-solving
 - Building backend projects
 - Contributing to open-source
-- Landing a Software Development Internship
 
 ---
 
-## 📫 Connect With Me
+## 📫 
 - LinkedIn: linkedin.com/in/kashifrazayt
-- Email: kashifrazaofficial1@gmail.com
   
 ⭐ “Consistency beats motivation.”
