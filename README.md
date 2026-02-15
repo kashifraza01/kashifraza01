@@ -38,7 +38,5 @@
 
 ---
 
-## 📫 
-- LinkedIn: linkedin.com/in/kashifrazayt
-  
+## 📫   
 ⭐ “Consistency beats motivation.”
