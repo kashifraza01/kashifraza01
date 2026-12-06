@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Kashif Raza</h1>
-<h3 align="center">BSCS Student | Java Developer | Learning .NET & DSA</h3>
+<h3 align="center">🎓 Final Year Student | 💻 Software Engineer | 🚀 Always Learning, Always Creating.</h3>
 
 ---
 
